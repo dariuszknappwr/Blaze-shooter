@@ -9,6 +9,7 @@ var grid: Grid
 
 signal conveyor_full()
 signal shooter_completed_path(shooter: Shooter)
+signal shooter_out_of_bullets(shooter: Shooter)
 
 func initialize(grid_data: Grid) -> void:
 	if !_steps.is_empty():
@@ -97,9 +98,19 @@ func _try_shoot(shooter: Shooter):
 		return;
 	var target = find_target(shooter)
 	if target != Vector2i(-1,-1):
-		grid.get_cell(target.x, target.y).hit()
+		_shoot(shooter,target)
 	
 	state.has_shot_this_step = true
+
+func _shoot(shooter: Shooter, target: Vector2i):
+	grid.get_cell(target.x, target.y).hit()
+	shooter.number_of_bullets -= 1
+	if shooter.number_of_bullets <= 0:
+		shooter_out_of_bullets.emit(shooter)
+
+func exhaust_shooter(shooter: Shooter):
+	remove_shooter_from_conveyor(shooter)
+	
 
 func get_step(index: int) -> Step:
 	if index < 0 or index >= _steps.size():
