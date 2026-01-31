@@ -5,6 +5,8 @@ var _width : int
 var _length : int
 var _values := []
 
+signal level_completed
+
 func _init(w: int, l: int):
 	_width = w
 	_length = l
@@ -71,4 +73,5 @@ func get_number_of_non_empty_cells():
 
 func check_if_level_cleared():
 	if get_number_of_non_empty_cells() == 0:
+		level_completed.emit()
 		print("Level Cleared")

@@ -1,7 +1,7 @@
 extends Node3D
 class_name ColorController
 
-@export var legend: GridLegend
+var legend: GridLegend
 
 func map_char_to_color(character: String) -> Color:
 	if not legend:
