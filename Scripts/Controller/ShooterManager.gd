@@ -86,11 +86,41 @@ func _on_shooter_completed_path(shooter: Shooter):
 	return
 
 func _on_shooter_clicked(shooter):
-	if not _move_shooter_from_rack_to_conveyor(shooter):
+	if _try_send_shooter_to_conveyor(shooter):
+		_move_shooter_view_to_conveyor_start(shooter)
 		return
-	var view = _get_view_for_shooter(shooter)
-	if view != null:
-		view.move_to(conveyorView.get_conveyor_start_world_position())
+	
+	if _try_send_shooter_from_bench(shooter):
+		_move_shooter_view_to_conveyor_start(shooter)
+
+func _try_send_shooter_to_conveyor(shooter: Shooter) -> bool:
+	if not rack.can_remove_shooter_from_top(shooter):
+		return false
+	
+	if not conveyor.can_put_shooter_on_conveyor(shooter):
+		return false
+	
+	rack.remove_shooter_from_top(shooter)
+	conveyor.put_shooter_on_conveyor(shooter)
+	return true
+
+func _move_shooter_view_to_conveyor_start(shooter: Shooter) -> void:
+	var view := _get_view_for_shooter(shooter)
+	if view == null:
+		return
+	
+	view.move_to(conveyorView.get_conveyor_start_world_position())
+
+func _try_send_shooter_from_bench(shooter: Shooter) -> bool:
+	if not benchController.can_remove_shooter(shooter):
+		return false
+
+	if not conveyor.can_put_shooter_on_conveyor(shooter):
+		return false
+
+	benchController.remove_shooter(shooter)
+	conveyor.put_shooter_on_conveyor(shooter)
+	return true
 
 func _get_view_for_shooter(shooter: Shooter) -> Node3D:
 	return shooter_container_views.get(shooter)
