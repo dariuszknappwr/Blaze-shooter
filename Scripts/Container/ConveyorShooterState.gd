@@ -18,3 +18,4 @@ func get_next_step_index():
 
 func advance():
 	path_index += 1
+	has_shot_this_step = false

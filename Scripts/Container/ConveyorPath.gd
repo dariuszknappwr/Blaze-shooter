@@ -66,6 +66,7 @@ func _current_step(shooter: Shooter):
 
 func can_put_shooter_on_conveyor(shooter: Shooter) -> bool:
 	if shooters_on_conveyor.size() >= max_conveyor_shooters:
+		conveyor_full.emit()
 		return false
 	return true
 
@@ -79,10 +80,12 @@ func update_conveyor(delta:float):
 		state.time_since_last_step += delta
 		if state.time_since_last_step >= state.step_interval:
 			_process_shooter_state_on_conveyor(state)
+	
 
 func _process_shooter_state_on_conveyor(state: ConveyorShooterState)-> void:
 	var shooter = state.shooter
 	_try_shoot(shooter)
+	
 	_advance_shooter(shooter)
 	state.time_since_last_step = 0
 	
@@ -95,6 +98,7 @@ func _try_shoot(shooter: Shooter):
 	var target = find_target(shooter)
 	if target != Vector2i(-1,-1):
 		grid.get_cell(target.x, target.y).hit()
+		print("shot")
 	
 	state.has_shot_this_step = true
 
@@ -119,7 +123,9 @@ func find_target(shooter: Shooter) -> Vector2i:
 	var step = _current_step(shooter)
 	if step == null:
 		return Vector2i(-1,-1)
-	return ShooterTargetFinder.find_target_from_step(step, shooter.color_symbol, grid)
+	var target = ShooterTargetFinder.find_target_from_step(step, shooter.color_symbol, grid)
+	print(target)
+	return target
 
 func get_shooters_on_conveyor() -> Array[Shooter]:
 	var shooters: Array[Shooter]

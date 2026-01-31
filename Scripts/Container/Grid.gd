@@ -41,3 +41,7 @@ func get_cell_safe(x: int, y: int) -> Cell:
 
 func get_grid_size() -> Vector2i:
 	return Vector2i(_width,_length)
+
+func remove_cell(x, y):
+	_values[x][y] = null
+	print("Removed cell ("+x+","+y+")")
