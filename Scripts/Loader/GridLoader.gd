@@ -22,6 +22,7 @@ func load_from_file(path: String) -> Grid:
 			var character = line[x]
 			var cell = Cell.new()
 			cell.color_symbol = character
+			cell.cellDestoryed.connect(grid._on_cell_destroyed)
 			grid.set_cell(x,y,cell)
 	
 	return grid

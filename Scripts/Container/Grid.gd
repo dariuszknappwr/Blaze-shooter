@@ -42,6 +42,33 @@ func get_cell_safe(x: int, y: int) -> Cell:
 func get_grid_size() -> Vector2i:
 	return Vector2i(_width,_length)
 
-func remove_cell(x, y):
-	_values[x][y] = null
-	print("Removed cell ("+x+","+y+")")
+func get_cell_position(cell: Cell) -> Vector2i:
+	for x in range(_width):
+		for y in range(_length):
+			if cell == _values[y][x]:
+				return Vector2i(x,y)
+	return Vector2i(-1,-1)
+
+func _on_cell_destroyed(cell: Cell):
+	check_if_level_cleared()
+	
+func remove_cell(position: Vector2i):
+	#instead of removing cell consider checking cell.isEmpty()
+	if position == Vector2i(-1,-1):
+		push_error("You should not remove invalid cell")
+	var x = position.x
+	var y = position.y
+	_values[y][x] = null
+	print("Removed cell ("+str(x)+","+str(y)+")")
+
+func get_number_of_non_empty_cells():
+	var non_empty_cells := 0
+	for y in range(_length):
+		for x in range(_width):
+			if(not get_cell(x,y).is_empty()):
+				non_empty_cells += 1
+	return non_empty_cells
+
+func check_if_level_cleared():
+	if get_number_of_non_empty_cells() == 0:
+		print("Level Cleared")
