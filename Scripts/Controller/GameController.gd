@@ -1,8 +1,7 @@
 extends Node
 class_name GameController
 
-@export var map_path: String = "res://Levels/1.txt"
-@export var legend: GridLegend
+@export var level_config: LevelConfig
 @export var grid_view: GridView
 @export var grid_config: GridConfig
 @export var shooter_manager: ShooterManager
@@ -28,7 +27,7 @@ func _ready():
 
 func load_level() -> Grid:
 	var loader = GridLoader.new()
-	var grid = loader.load_from_file(map_path)
+	var grid = loader.load_from_file(level_config.map_path)
 	if grid == null:
 		push_error("GameController: failed to load grid from file")
 	return grid
@@ -48,6 +47,7 @@ func initialize_game(grid: Grid) -> void:
 	conveyorView.setup(conveyor, grid)
 	conveyorController.setup(conveyor)
 	
-	
-	rackView.setup(rack)
-	shooter_manager.spawn_default_shooters(rack, conveyor)
+	var grid_size = grid.get_grid_size().y
+	var conveyor_size = 1
+	rackView.setup(rack, Vector3.BACK * (grid_size + conveyor_size) * grid_config.cell_size)
+	shooter_manager.spawn_shooters(level_config.shooter_configs, rack, conveyor)

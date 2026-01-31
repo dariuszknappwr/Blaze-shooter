@@ -6,7 +6,6 @@ class_name ShooterManager
 @export var color_controller: ColorController
 @export var rackView: RackView
 @export var conveyorView: ConveyorPathView
-@export var default_shooter_symbols: Array = ["0","1","1","2","0","1","2","0","0","1"]
 @export var benchView: BenchView
 @export var benchController: BenchController
 
@@ -21,19 +20,19 @@ func _process(delta: float):
 		var target_pos = conveyorView.get_conveyor_step_world_position_from_index(state.path_index)
 		view.move_to(target_pos)
 
-func spawn_shooters(shooter_symbols: Array, shooter_rack: Rack, conveyorPath_: ConveyorPath):
+func spawn_shooters(shooter_configs: Array, shooter_rack: Rack, conveyorPath_: ConveyorPath):
 	rack = shooter_rack
 	conveyor = conveyorPath_
 	
-	for i in range(shooter_symbols.size()):
-		var color_symbol = shooter_symbols[i]
-		var shooter = create_shooter(color_symbol, i, i)
+	for i in range(shooter_configs.size()):
+		var cfg: ShooterConfig = shooter_configs[i]
+		var symbol = cfg.color_symbol
+		var shooter = create_shooter(symbol, cfg.bullets, i)
 		var view = create_shooter_view(shooter)
+		print("Color_symbol:")
+		print(cfg.color_symbol)
 	
 	_update_shooter_view()
-
-func spawn_default_shooters(shooter_rack: Rack, conveyorPath_: ConveyorPath):
-	spawn_shooters(default_shooter_symbols, shooter_rack, conveyorPath_)
 
 func connect_signals(conveyorPath: ConveyorPath, rack_data: Rack):
 	conveyor = conveyorPath

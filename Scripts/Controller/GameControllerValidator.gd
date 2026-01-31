@@ -2,9 +2,6 @@ extends Object
 class_name GameControllerValidator
 
 static func validate(game_controller) -> bool:
-	if not game_controller.legend:
-		push_error("GameController: legend is not assigned!")
-		return false
 	if not game_controller.grid_view:
 		push_error("GameController: grid_view is not assigned!")
 		return false

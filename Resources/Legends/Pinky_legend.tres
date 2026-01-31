@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="GridLegend" load_steps=2 format=3 uid="uid://dpvjqd2x548j8"]
+
+[ext_resource type="Script" uid="uid://c5ghdh80y28jy" path="res://Scripts/Data/GridLegend.gd" id="1_4dfmb"]
+
+[resource]
+script = ExtResource("1_4dfmb")
+char_to_color = {
+"0": Color(0.9208111, 0.5691332, 0.8808498, 1),
+"1": Color(0.94726783, 0.39835432, 0.51875585, 1),
+"2": Color(0.72468376, 0.13467643, 0.65141785, 1)
+}
+metadata/_custom_type_script = "uid://c5ghdh80y28jy"
