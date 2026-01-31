@@ -98,7 +98,6 @@ func _try_shoot(shooter: Shooter):
 	var target = find_target(shooter)
 	if target != Vector2i(-1,-1):
 		grid.get_cell(target.x, target.y).hit()
-		print("shot")
 	
 	state.has_shot_this_step = true
 
@@ -124,7 +123,6 @@ func find_target(shooter: Shooter) -> Vector2i:
 	if step == null:
 		return Vector2i(-1,-1)
 	var target = ShooterTargetFinder.find_target_from_step(step, shooter.color_symbol, grid)
-	print(target)
 	return target
 
 func get_shooters_on_conveyor() -> Array[Shooter]:

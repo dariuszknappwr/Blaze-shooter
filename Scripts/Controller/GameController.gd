@@ -11,6 +11,7 @@ class_name GameController
 @export var conveyorController: ConveyorController
 @export var benchController: BenchController
 @export var rackView: RackView
+@export var scene_controller: SceneController
 var conveyor: ConveyorPath
 var rack: Rack
 var bench: Bench
@@ -41,6 +42,7 @@ func initialize_game(grid: Grid) -> void:
 	
 	bench = Bench.new()
 	benchController.setup(bench)
+	bench.gameOver.connect(scene_controller._on_game_over)
 	
 	conveyor.initialize(grid)
 	conveyorView.setup(conveyor, grid)
