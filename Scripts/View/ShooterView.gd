@@ -5,7 +5,7 @@ class_name ShooterView
 @export var color_controller: ColorController
 
 var shooter: Shooter
-var move_speed := 5.0
+var move_speed := 50.0
 var target_position: Vector3
 var original_color: Color
 signal clicked(shooter: Shooter)
@@ -44,4 +44,18 @@ func move_to(target: Vector3):
 
 func _process(delta: float) -> void:
 	if target_position != null:
-		global_transform.origin = global_transform.origin.lerp(target_position, move_speed * delta)
+		global_transform.origin = constant_time_interpolation(position, target_position, 0.15, delta)
+
+func constant_time_interpolation(current: Vector3, target: Vector3, duration: float, delta: float) -> Vector3:
+	var direction = target - current
+	var distance = direction.length()
+
+	if distance == 0 or duration <= 0:
+		return target
+
+	var step = distance / duration * delta
+
+	if step >= distance:
+		return target
+	else:
+		return current + direction.normalized() * step

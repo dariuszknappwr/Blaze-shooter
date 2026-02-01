@@ -57,6 +57,8 @@ func _on_shooter_added_to_rack(shooter: Shooter, pos: Vector3):
 func _on_shooter_out_of_bullets(shooter: Shooter):
 	conveyor.exhaust_shooter(shooter)
 	var view = _get_view_for_shooter(shooter)
+	if view == null:
+		return
 	view.hide()
 
 func _update_shooter_view():

@@ -21,4 +21,5 @@ map_path = "Levels/1.txt"
 shooter_configs = Array[ExtResource("2_p7u10")]([ExtResource("5_ayikc"), ExtResource("6_0n5i6"), ExtResource("8_w6ha8"), ExtResource("8_0pc23"), ExtResource("5_xo5il"), ExtResource("5_xo5il"), ExtResource("10_kaqe8"), ExtResource("7_1tf16"), ExtResource("6_0n5i6"), ExtResource("12_e5a3j"), ExtResource("7_twpw3"), ExtResource("7_1tf16"), ExtResource("14_g1031"), ExtResource("6_0n5i6"), ExtResource("7_twpw3"), ExtResource("5_xo5il")])
 grid_legend = ExtResource("1_6eu0t")
 level_scene = ExtResource("2_xo5il")
+camera_position = Vector3(10, 20, 20)
 metadata/_custom_type_script = "uid://d0ftwgi4lfyy6"

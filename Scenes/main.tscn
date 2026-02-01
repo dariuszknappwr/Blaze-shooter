@@ -1,6 +1,7 @@
-[gd_scene load_steps=23 format=3 uid="uid://w47h8kxhiq20"]
+[gd_scene load_steps=22 format=3 uid="uid://w47h8kxhiq20"]
 
 [ext_resource type="PackedScene" uid="uid://exxg2xsnft62" path="res://Models/mesh_instance_3d.tscn" id="2_bo1nx"]
+[ext_resource type="Resource" uid="uid://bcinqq7jmbp36" path="res://Resources/grid_padding.tres" id="3_hibaj"]
 [ext_resource type="Script" uid="uid://bd35n1nt0077u" path="res://Scripts/Controller/GameController.gd" id="3_jjvhh"]
 [ext_resource type="Script" uid="uid://c3gt5jl64y1jf" path="res://Scripts/View/GridView.gd" id="4_jjvhh"]
 [ext_resource type="Script" uid="uid://d0ftwgi4lfyy6" path="res://Scripts/Data/LevelConfig.gd" id="5_h1bgf"]
@@ -20,14 +21,6 @@
 [ext_resource type="Script" uid="uid://cfv5wep1hh1qo" path="res://Scripts/Controller/SceneController.gd" id="15_wsu2k"]
 [ext_resource type="PackedScene" uid="uid://dlsgm4aaaqoqg" path="res://Scenes/GameOver.tscn" id="16_k12tt"]
 
-[sub_resource type="Resource" id="Resource_kry3j"]
-script = ExtResource("6_21xkr")
-metadata/_custom_type_script = "uid://bu5wlhnmtwknd"
-
-[sub_resource type="Resource" id="Resource_d1ilt"]
-script = ExtResource("6_21xkr")
-metadata/_custom_type_script = "uid://bu5wlhnmtwknd"
-
 [sub_resource type="Resource" id="Resource_hptm8"]
 script = ExtResource("6_21xkr")
 metadata/_custom_type_script = "uid://bu5wlhnmtwknd"
@@ -35,7 +28,9 @@ metadata/_custom_type_script = "uid://bu5wlhnmtwknd"
 [node name="Main" type="Node3D"]
 
 [node name="Camera3D" type="Camera3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 0.23305514, 0.97246355, 0, -0.97246355, 0.23305514, 10.314312, 27.065895, 31.356998)
+transform = Transform3D(1, 0, 0, 0, 0.17364822, 0.9848078, 0, -0.9848078, 0.17364822, 10.314312, 47.700645, 28.667915)
+projection = 1
+size = 36.532
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
@@ -46,9 +41,9 @@ shadow_opacity = 0.82
 [node name="GridView" type="Node" parent="."]
 script = ExtResource("4_jjvhh")
 cell_view_scene = ExtResource("2_bo1nx")
-grid_config = SubResource("Resource_kry3j")
+grid_config = ExtResource("3_hibaj")
 
-[node name="GameController" type="Node" parent="." node_paths=PackedStringArray("grid_view", "shooter_manager", "color_controller", "conveyorView", "conveyorController", "benchController", "rackView", "scene_controller", "benchView")]
+[node name="GameController" type="Node" parent="." node_paths=PackedStringArray("grid_view", "shooter_manager", "color_controller", "conveyorView", "conveyorController", "benchController", "rackView", "scene_controller", "benchView", "camera")]
 script = ExtResource("3_jjvhh")
 levels = Array[ExtResource("5_h1bgf")]([ExtResource("6_b3802"), ExtResource("7_b3802")])
 grid_view = NodePath("../GridView")
@@ -61,6 +56,7 @@ benchController = NodePath("../Bench_Controller")
 rackView = NodePath("../RackView")
 scene_controller = NodePath("../SceneController")
 benchView = NodePath("../BenchView")
+camera = NodePath("../Camera3D")
 metadata/_custom_type_script = "uid://bd35n1nt0077u"
 
 [node name="ShooterManager" type="Node3D" parent="." node_paths=PackedStringArray("color_controller", "rackView", "conveyorView", "benchView", "benchController")]
@@ -79,7 +75,7 @@ metadata/_custom_type_script = "uid://ov4rieg0a4il"
 
 [node name="ConveyorPathView" type="Node3D" parent="."]
 script = ExtResource("9_d1ilt")
-grid_config = SubResource("Resource_d1ilt")
+grid_config = ExtResource("3_hibaj")
 
 [node name="RackView" type="Node3D" parent="."]
 script = ExtResource("9_ynf5e")

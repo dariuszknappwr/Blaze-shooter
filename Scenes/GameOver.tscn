@@ -6,8 +6,8 @@ font_size = 60
 [node name="GameOver" type="Node3D"]
 
 [node name="Label" type="Label" parent="."]
-offset_right = 1158.0
-offset_bottom = 641.0
+offset_right = 811.0
+offset_bottom = 907.0
 text = "Game Over"
 label_settings = SubResource("LabelSettings_qg30o")
 horizontal_alignment = 1

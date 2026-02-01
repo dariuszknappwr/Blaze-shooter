@@ -7,3 +7,4 @@ class_name LevelConfig
 @export var max_conveyor_shooters: int = 5
 @export var grid_legend: GridLegend
 @export var level_scene: PackedScene
+@export var camera_position: Vector3
