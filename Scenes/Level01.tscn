@@ -5,4 +5,4 @@
 [node name="Level01" type="Node3D"]
 
 [node name="bridge-draw2" parent="." instance=ExtResource("20_a3p23")]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 2.7833574, -1.1920929e-07, -0.43842173)
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 2.7833574, -1.8002234, -0.43842173)

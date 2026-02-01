@@ -88,7 +88,6 @@ script = ExtResource("9_d1ilt")
 grid_config = SubResource("Resource_d1ilt")
 
 [node name="RackView" type="Node3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 11)
 script = ExtResource("9_ynf5e")
 slot_scene = ExtResource("10_hptm8")
 grid_config = SubResource("Resource_hptm8")

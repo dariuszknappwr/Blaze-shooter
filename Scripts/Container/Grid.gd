@@ -61,7 +61,6 @@ func remove_cell(position: Vector2i):
 	var x = position.x
 	var y = position.y
 	_values[y][x] = null
-	#print("Removed cell ("+str(x)+","+str(y)+")")
 
 func get_number_of_non_empty_cells():
 	var non_empty_cells := 0
