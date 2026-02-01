@@ -46,7 +46,7 @@ grid_config = ExtResource("3_hibaj")
 
 [node name="GameController" type="Node" parent="." node_paths=PackedStringArray("grid_view", "shooter_manager", "color_controller", "conveyorView", "conveyorController", "benchController", "rackView", "scene_controller", "benchView", "camera")]
 script = ExtResource("3_jjvhh")
-levels = Array[ExtResource("5_h1bgf")]([ExtResource("6_pdsj5"), ExtResource("6_b3802"), ExtResource("7_b3802")])
+levels = Array[ExtResource("5_h1bgf")]([ExtResource("6_b3802"), ExtResource("6_pdsj5"), ExtResource("7_b3802")])
 grid_view = NodePath("../GridView")
 grid_config = ExtResource("8_fevyy")
 shooter_manager = NodePath("../ShooterManager")

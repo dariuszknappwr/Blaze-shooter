@@ -4,12 +4,12 @@
 [ext_resource type="Script" uid="uid://d0ftwgi4lfyy6" path="res://Scripts/Data/LevelConfig.gd" id="1_y61wd"]
 [ext_resource type="Script" uid="uid://4nxrp57h5wbe" path="res://Scripts/Data/ShooterConfig.gd" id="2_fv0dg"]
 [ext_resource type="PackedScene" uid="uid://dqj8twym68243" path="res://Scenes/Level03.tscn" id="2_y6tmg"]
-[ext_resource type="Resource" uid="uid://c6a7bn3flthr4" path="res://Resources/Shooters/6_30.tres" id="5_8kmqs"]
+[ext_resource type="Resource" uid="uid://ctp5fbvyv48ly" path="res://Resources/Shooters/0_40.tres" id="5_mw7aj"]
 
 [resource]
 script = ExtResource("1_y61wd")
 map_path = "Levels/3.txt"
-shooter_configs = Array[ExtResource("2_fv0dg")]([ExtResource("5_8kmqs")])
+shooter_configs = Array[ExtResource("2_fv0dg")]([ExtResource("5_mw7aj")])
 grid_legend = ExtResource("1_mw7aj")
 level_scene = ExtResource("2_y6tmg")
 camera_position = Vector3(28, 20, 40)

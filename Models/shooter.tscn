@@ -15,3 +15,9 @@ grid_config = SubResource("Resource_6bp64")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="."]
 transform = Transform3D(-2, 0, -1.7484555e-07, 0, 2, 0, 1.7484555e-07, 0, -2, 0, 0, 0)
 mesh = ExtResource("3_qdjya")
+
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0634689, 0)
+text = "10"
+font_size = 160
+outline_size = 60

@@ -48,7 +48,7 @@ func connect_signals(conveyorPath: ConveyorPath, rack_data: Rack):
 	rack_data.shooter_added_to_rack.connect(rackView.update_rack_view)
 
 func _on_conveyor_full():
-	print("Conveyor is full! Game might need to handle this")
+	print("Conveyor is full!")
 
 func _on_shooter_added_to_rack(shooter: Shooter, pos: Vector3):
 	var view: Node3D = _get_view_for_shooter(shooter)

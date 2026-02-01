@@ -105,7 +105,7 @@ func _try_shoot(shooter: Shooter):
 
 func _shoot(shooter: Shooter, target: Vector2i):
 	grid.get_cell(target.x, target.y).hit()
-	shooter.number_of_bullets -= 1
+	shooter.shoot()
 	if shooter.number_of_bullets <= 0:
 		shooter_out_of_bullets.emit(shooter)
 
