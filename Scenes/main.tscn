@@ -55,7 +55,7 @@ script = ExtResource("4_jjvhh")
 cell_view_scene = ExtResource("2_bo1nx")
 grid_config = SubResource("Resource_kry3j")
 
-[node name="GameController" type="Node" parent="." node_paths=PackedStringArray("grid_view", "shooter_manager", "color_controller", "conveyorView", "conveyorController", "benchController", "rackView", "scene_controller")]
+[node name="GameController" type="Node" parent="." node_paths=PackedStringArray("grid_view", "shooter_manager", "color_controller", "conveyorView", "conveyorController", "benchController", "rackView", "scene_controller", "benchView")]
 script = ExtResource("3_jjvhh")
 levels = Array[ExtResource("5_h1bgf")]([ExtResource("6_b3802"), ExtResource("7_b3802")])
 grid_view = NodePath("../GridView")
@@ -67,6 +67,7 @@ conveyorController = NodePath("../ConveyorController")
 benchController = NodePath("../Bench_Controller")
 rackView = NodePath("../RackView")
 scene_controller = NodePath("../SceneController")
+benchView = NodePath("../BenchView")
 metadata/_custom_type_script = "uid://bd35n1nt0077u"
 
 [node name="ShooterManager" type="Node3D" parent="." node_paths=PackedStringArray("color_controller", "rackView", "conveyorView", "benchView", "benchController")]
@@ -101,7 +102,6 @@ benchView = NodePath("../BenchView")
 
 [node name="BenchView" type="Node3D" parent="."]
 script = ExtResource("14_jkdf5")
-bench_starting_position = Vector3(10, 0, 2)
 
 [node name="SceneController" type="Node3D" parent="." node_paths=PackedStringArray("level_root")]
 script = ExtResource("15_wsu2k")

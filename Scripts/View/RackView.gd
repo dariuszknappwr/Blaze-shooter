@@ -18,7 +18,7 @@ func get_shooter_world_position(shooter: Shooter) -> Vector3:
 	var pos3D = Vector3(pos2D.x, 0, pos2D.y)
 	return _starting_position + pos3D * grid_config.cell_size
 
-func update_rack_view(shooter: , position: ):
+func update_rack_view(shooter , position ):
 	var cell_size = grid_config.cell_size
 	clear()
 	for row_index in range(rack.slots.size()):

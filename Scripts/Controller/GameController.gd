@@ -11,6 +11,7 @@ class_name GameController
 @export var benchController: BenchController
 @export var rackView: RackView
 @export var scene_controller: SceneController
+@export var benchView: BenchView
 var conveyor: ConveyorPath
 var rack: Rack
 var bench: Bench
@@ -69,7 +70,10 @@ func initialize_game() -> void:
 	var rack_starting_position = Vector3.BACK * (grid_size + conveyor_size) * grid_config.cell_size
 	rackView.setup(rack, rack_starting_position)
 	shooter_manager.spawn_shooters(level_config.shooter_configs, rack, conveyor)
-
+	
+	grid_size = grid.get_grid_size().x
+	var bench_starting_position = Vector3.RIGHT * (grid_size + conveyor_size) * grid_config.cell_size
+	benchView.setup(bench_starting_position)
 
 func load_next_level():
 	var next_index = current_level_index + 1
