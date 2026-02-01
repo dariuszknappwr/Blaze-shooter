@@ -6,4 +6,6 @@ func setup(conveyor_data: ConveyorPath):
 	conveyor = conveyor_data
 
 func _process(delta: float):
+	if conveyor == null:
+		return
 	conveyor.update_conveyor(delta)

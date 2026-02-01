@@ -1,7 +1,8 @@
-[gd_resource type="Resource" script_class="LevelConfig" load_steps=5 format=3 uid="uid://cm1g36qpfu4jx"]
+[gd_resource type="Resource" script_class="LevelConfig" load_steps=6 format=3 uid="uid://cm1g36qpfu4jx"]
 
 [ext_resource type="Resource" uid="uid://byo553blo0asw" path="res://Resources/Legends/default_legend.tres" id="1_3spn5"]
 [ext_resource type="Script" uid="uid://d0ftwgi4lfyy6" path="res://Scripts/Data/LevelConfig.gd" id="1_20iii"]
+[ext_resource type="PackedScene" uid="uid://ddlypxpm8oha0" path="res://Scenes/Level02.tscn" id="2_2tl71"]
 [ext_resource type="Script" uid="uid://4nxrp57h5wbe" path="res://Scripts/Data/ShooterConfig.gd" id="2_d6lsa"]
 [ext_resource type="Resource" uid="uid://6aqiy8dkes07" path="res://Resources/Shooters/1_10.tres" id="4_2tl71"]
 
@@ -10,4 +11,5 @@ script = ExtResource("1_20iii")
 map_path = "Levels/2.txt"
 shooter_configs = Array[ExtResource("2_d6lsa")]([ExtResource("4_2tl71"), ExtResource("4_2tl71")])
 grid_legend = ExtResource("1_3spn5")
+level_scene = ExtResource("2_2tl71")
 metadata/_custom_type_script = "uid://d0ftwgi4lfyy6"

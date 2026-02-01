@@ -104,6 +104,9 @@ benchView = NodePath("../BenchView")
 script = ExtResource("14_jkdf5")
 bench_starting_position = Vector3(10, 0, 2)
 
-[node name="SceneController" type="Node3D" parent="."]
+[node name="SceneController" type="Node3D" parent="." node_paths=PackedStringArray("level_root")]
 script = ExtResource("15_wsu2k")
 game_over_scene = ExtResource("16_k12tt")
+level_root = NodePath("../LevelRoot")
+
+[node name="LevelRoot" type="Node3D" parent="."]

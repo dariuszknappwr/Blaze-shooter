@@ -20,12 +20,8 @@ var level_config: LevelConfig
 func _ready():
 	if not GameControllerValidator.validate(self):
 		return
-		
-	var grid = load_level(current_level_index)
-	if grid == null:
-		return
-	
-	initialize_game(grid)
+	load_level(0)
+	initialize_game()
 
 func load_level(index: int) -> Grid:
 	if index < 0 or index >= levels.size():
@@ -34,6 +30,8 @@ func load_level(index: int) -> Grid:
 	
 	current_level_index = index
 	level_config = levels[index]
+	
+	scene_controller.load_level_scene(level_config.level_scene)
 	
 	color_controller.legend = level_config.grid_legend
 	
@@ -47,7 +45,10 @@ func load_level(index: int) -> Grid:
 	
 	return grid
 
-func initialize_game(grid: Grid) -> void:
+func initialize_game() -> void:
+	var grid = load_level(current_level_index)
+	if grid == null:
+		return
 	grid_view.set_grid(grid, color_controller)
 	
 	rack = Rack.new()
@@ -76,4 +77,4 @@ func load_next_level():
 		scene_controller.show_game_over()
 		return
 	
-	initialize_game(grid)
+	initialize_game()

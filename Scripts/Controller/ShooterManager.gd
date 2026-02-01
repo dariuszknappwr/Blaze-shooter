@@ -14,6 +14,8 @@ var shooter_container_views: Dictionary = {}
 var rack: Rack
 
 func _process(delta: float):
+	if conveyor == null:
+		return
 	for shooter in conveyor.get_shooters_on_conveyor():
 		var view = _get_view_for_shooter(shooter)
 		var state = conveyor._get_shooter_state(shooter)

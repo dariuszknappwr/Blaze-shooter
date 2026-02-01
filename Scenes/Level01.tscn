@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://ctkcy0jl3qclq"]
+
+[ext_resource type="PackedScene" uid="uid://c22ul84a1gfmq" path="res://Models/GLB format/bridge-draw.glb" id="20_a3p23"]
+
+[node name="Level01" type="Node3D"]
+
+[node name="bridge-draw2" parent="." instance=ExtResource("20_a3p23")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 2.7833574, -1.1920929e-07, -0.43842173)
