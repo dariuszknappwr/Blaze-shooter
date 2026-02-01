@@ -19,6 +19,10 @@ func _process(delta: float):
 	for shooter in conveyor.get_shooters_on_conveyor():
 		var view = _get_view_for_shooter(shooter)
 		var state = conveyor._get_shooter_state(shooter)
+		var index = state.path_index
+		if index >= 0:
+			var step = conveyor.get_step(state.path_index)
+			view.set_forward(step.get_forward_3d())
 		var target_pos = conveyorView.get_conveyor_step_world_position_from_index(state.path_index)
 		view.move_to(target_pos)
 

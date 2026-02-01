@@ -1,9 +1,8 @@
 [gd_scene load_steps=3 format=3 uid="uid://exxg2xsnft62"]
 
+[ext_resource type="ArrayMesh" uid="uid://vv311rwvc3vj" path="res://Models/tower_defense/snow-tile.obj" id="1_bu4v1"]
 [ext_resource type="Script" uid="uid://pjcxbqs7c2uo" path="res://Scripts/View/CellView.gd" id="1_trcwj"]
 
-[sub_resource type="BoxMesh" id="BoxMesh_tckc5"]
-
 [node name="MeshInstance3D" type="MeshInstance3D"]
-mesh = SubResource("BoxMesh_tckc5")
+mesh = ExtResource("1_bu4v1")
 script = ExtResource("1_trcwj")

@@ -59,3 +59,8 @@ func constant_time_interpolation(current: Vector3, target: Vector3, duration: fl
 		return target
 	else:
 		return current + direction.normalized() * step
+
+func set_forward(direction: Vector3) -> void:
+	if direction.length() == 0:
+		return
+	look_at(global_transform.origin + direction, Vector3.UP)

@@ -10,6 +10,7 @@ var grid: Grid
 signal conveyor_full()
 signal shooter_completed_path(shooter: Shooter)
 signal shooter_out_of_bullets(shooter: Shooter)
+signal shooter_shot(shooter: Shooter)
 
 func initialize(grid_data: Grid) -> void:
 	if !_steps.is_empty():
