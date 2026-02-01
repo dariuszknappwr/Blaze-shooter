@@ -8,3 +8,4 @@ class_name LevelConfig
 @export var grid_legend: GridLegend
 @export var level_scene: PackedScene
 @export var camera_position: Vector3
+@export var camera_size: float

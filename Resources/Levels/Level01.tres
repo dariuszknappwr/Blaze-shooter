@@ -22,4 +22,5 @@ shooter_configs = Array[ExtResource("2_p7u10")]([ExtResource("5_ayikc"), ExtReso
 grid_legend = ExtResource("1_6eu0t")
 level_scene = ExtResource("2_xo5il")
 camera_position = Vector3(10, 20, 20)
+camera_size = 36.5
 metadata/_custom_type_script = "uid://d0ftwgi4lfyy6"

@@ -77,6 +77,7 @@ func initialize_game() -> void:
 	benchView.setup(bench_starting_position)
 	
 	camera.global_transform.origin = level_config.camera_position
+	camera.size = level_config.camera_size
 
 func load_next_level():
 	var next_index = current_level_index + 1

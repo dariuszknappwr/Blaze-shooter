@@ -1,4 +1,4 @@
-[gd_scene load_steps=77 format=3 uid="uid://d0im4gsvhkv51"]
+[gd_scene load_steps=138 format=3 uid="uid://d0im4gsvhkv51"]
 
 [ext_resource type="PackedScene" uid="uid://c22ul84a1gfmq" path="res://Models/GLB format/bridge-draw.glb" id="1_t2aw2"]
 [ext_resource type="PackedScene" uid="uid://cjo5wavluksq3" path="res://Models/GLB format/bridge-straight-pillar.glb" id="2_1exwe"]
@@ -76,6 +76,67 @@
 [ext_resource type="PackedScene" uid="uid://b0f7jqoqvde5c" path="res://Models/GLB format/wall-stud.glb" id="74_iu0oi"]
 [ext_resource type="PackedScene" uid="uid://s7t5imlwgeo" path="res://Models/GLB format/wall-to-narrow.glb" id="75_taaac"]
 [ext_resource type="PackedScene" uid="uid://bq1gukecytfa7" path="res://Models/GLB format/wall.glb" id="76_7ok71"]
+[ext_resource type="PackedScene" uid="uid://rqun4joc4bn6" path="res://Models/conveyor_kit/GLB format/arrow-basic.glb" id="77_2e7l6"]
+[ext_resource type="PackedScene" uid="uid://c74hmximhk0nm" path="res://Models/conveyor_kit/GLB format/arrow.glb" id="78_ibbu0"]
+[ext_resource type="PackedScene" uid="uid://b1okn4xxlvun5" path="res://Models/conveyor_kit/GLB format/box-large.glb" id="79_f8d30"]
+[ext_resource type="PackedScene" uid="uid://vho7fk7llfr3" path="res://Models/conveyor_kit/GLB format/box-long.glb" id="80_ncxds"]
+[ext_resource type="PackedScene" uid="uid://ctp3e30vlb4tn" path="res://Models/conveyor_kit/GLB format/box-small.glb" id="81_at5if"]
+[ext_resource type="PackedScene" uid="uid://2ev6ohnn83m0" path="res://Models/conveyor_kit/GLB format/box-wide.glb" id="82_4c52v"]
+[ext_resource type="PackedScene" uid="uid://5pttouhwupg1" path="res://Models/conveyor_kit/GLB format/conveyor-bars-fence.glb" id="83_42sre"]
+[ext_resource type="PackedScene" uid="uid://cadkr4i8mljna" path="res://Models/conveyor_kit/GLB format/conveyor-bars-high.glb" id="84_4qf8c"]
+[ext_resource type="PackedScene" uid="uid://chyextchc36om" path="res://Models/conveyor_kit/GLB format/conveyor-bars-sides.glb" id="85_brv6q"]
+[ext_resource type="PackedScene" uid="uid://cjippqxmto8m0" path="res://Models/conveyor_kit/GLB format/conveyor-bars-stripe-fence.glb" id="86_7qjh0"]
+[ext_resource type="PackedScene" uid="uid://c4tff4n1jcymm" path="res://Models/conveyor_kit/GLB format/conveyor-bars-stripe-high.glb" id="87_ip5wu"]
+[ext_resource type="PackedScene" uid="uid://ilv0f3o8lnra" path="res://Models/conveyor_kit/GLB format/conveyor-bars-stripe-side.glb" id="88_4nuc8"]
+[ext_resource type="PackedScene" uid="uid://xoxde588ttjs" path="res://Models/conveyor_kit/GLB format/conveyor-bars-stripe.glb" id="89_h4xow"]
+[ext_resource type="PackedScene" uid="uid://tgd6sxpl3kom" path="res://Models/conveyor_kit/GLB format/conveyor-bars.glb" id="90_17uqm"]
+[ext_resource type="PackedScene" uid="uid://dli2fkmnh21x5" path="res://Models/conveyor_kit/GLB format/conveyor-long-sides.glb" id="91_dcjwx"]
+[ext_resource type="PackedScene" uid="uid://d3m2ilwpqc7ab" path="res://Models/conveyor_kit/GLB format/conveyor-long-stripe-sides.glb" id="92_3tsss"]
+[ext_resource type="PackedScene" uid="uid://qjoaa54fldyh" path="res://Models/conveyor_kit/GLB format/conveyor-long-stripe.glb" id="93_mnerc"]
+[ext_resource type="PackedScene" uid="uid://b58shlgaqjy14" path="res://Models/conveyor_kit/GLB format/conveyor-long.glb" id="94_q5kr2"]
+[ext_resource type="PackedScene" uid="uid://b6138et3sc3dl" path="res://Models/conveyor_kit/GLB format/conveyor-sides.glb" id="95_t4oiw"]
+[ext_resource type="PackedScene" uid="uid://dswckundkp6lq" path="res://Models/conveyor_kit/GLB format/conveyor-stripe-sides.glb" id="96_ifweo"]
+[ext_resource type="PackedScene" uid="uid://r7oynhkeqdfw" path="res://Models/conveyor_kit/GLB format/conveyor-stripe.glb" id="97_ckmf0"]
+[ext_resource type="PackedScene" uid="uid://brwhffow5eqwo" path="res://Models/conveyor_kit/GLB format/conveyor.glb" id="98_y257c"]
+[ext_resource type="PackedScene" uid="uid://ecj4uferu30q" path="res://Models/conveyor_kit/GLB format/cover-bar.glb" id="99_m0cbk"]
+[ext_resource type="PackedScene" uid="uid://csyaikgx222um" path="res://Models/conveyor_kit/GLB format/cover-corner.glb" id="100_v7mwb"]
+[ext_resource type="PackedScene" uid="uid://d3hexb7bry7gd" path="res://Models/conveyor_kit/GLB format/cover-hopper.glb" id="101_bvhq5"]
+[ext_resource type="PackedScene" uid="uid://x2um5141jd7w" path="res://Models/conveyor_kit/GLB format/cover-stripe-bar.glb" id="102_wo5y7"]
+[ext_resource type="PackedScene" uid="uid://iirqviqd8dm4" path="res://Models/conveyor_kit/GLB format/cover-stripe-corner.glb" id="103_t457y"]
+[ext_resource type="PackedScene" uid="uid://5s48nh142sl0" path="res://Models/conveyor_kit/GLB format/cover-stripe-hopper.glb" id="104_67sas"]
+[ext_resource type="PackedScene" uid="uid://kpi5eph1i627" path="res://Models/conveyor_kit/GLB format/cover-stripe-top.glb" id="105_732t8"]
+[ext_resource type="PackedScene" uid="uid://wm3yycai8qmx" path="res://Models/conveyor_kit/GLB format/cover-stripe-window.glb" id="106_l0ovo"]
+[ext_resource type="PackedScene" uid="uid://bsrtfn0faod0h" path="res://Models/conveyor_kit/GLB format/cover-stripe.glb" id="107_x83i3"]
+[ext_resource type="PackedScene" uid="uid://c1xgg1p7luw4g" path="res://Models/conveyor_kit/GLB format/cover-top.glb" id="108_6bofr"]
+[ext_resource type="PackedScene" uid="uid://cimsn0wd3cfds" path="res://Models/conveyor_kit/GLB format/cover-window.glb" id="109_33hne"]
+[ext_resource type="PackedScene" uid="uid://g0lixreyxce1" path="res://Models/conveyor_kit/GLB format/cover.glb" id="110_8ypxw"]
+[ext_resource type="PackedScene" uid="uid://bi3ndndy0boe2" path="res://Models/conveyor_kit/GLB format/door-wide-closed.glb" id="111_mflf2"]
+[ext_resource type="PackedScene" uid="uid://ddiutev1u8kly" path="res://Models/conveyor_kit/GLB format/door-wide-half.glb" id="112_nenii"]
+[ext_resource type="PackedScene" uid="uid://cddpygkcd0a7g" path="res://Models/conveyor_kit/GLB format/door-wide-open.glb" id="113_u3x25"]
+[ext_resource type="PackedScene" uid="uid://dd57rn4wnrpes" path="res://Models/conveyor_kit/GLB format/door.glb" id="114_gj3ny"]
+[ext_resource type="PackedScene" uid="uid://tsp28rleturc" path="res://Models/conveyor_kit/GLB format/floor-large.glb" id="115_5ievg"]
+[ext_resource type="PackedScene" uid="uid://24fbll05m0ji" path="res://Models/conveyor_kit/GLB format/floor.glb" id="116_5sa4l"]
+[ext_resource type="PackedScene" uid="uid://jw7cf2vpgqr4" path="res://Models/conveyor_kit/GLB format/robot-arm-a.glb" id="117_hsmdh"]
+[ext_resource type="PackedScene" uid="uid://crgmx2fyvgds" path="res://Models/conveyor_kit/GLB format/robot-arm-b.glb" id="118_1qsq2"]
+[ext_resource type="PackedScene" uid="uid://dg12vli5jdty" path="res://Models/conveyor_kit/GLB format/scanner-high.glb" id="119_0v7sw"]
+[ext_resource type="PackedScene" uid="uid://ooswfeterlou" path="res://Models/conveyor_kit/GLB format/scanner-low.glb" id="120_cai3i"]
+[ext_resource type="PackedScene" uid="uid://g63xtsn7wdwl" path="res://Models/conveyor_kit/GLB format/structure-corner-inner.glb" id="121_oi5w8"]
+[ext_resource type="PackedScene" uid="uid://cng2033dyxkdd" path="res://Models/conveyor_kit/GLB format/structure-corner-outer.glb" id="122_60p6u"]
+[ext_resource type="PackedScene" uid="uid://b4v3lauj5pp30" path="res://Models/conveyor_kit/GLB format/structure-doorway-wide.glb" id="123_c63ky"]
+[ext_resource type="PackedScene" uid="uid://cuu2bsh275ysp" path="res://Models/conveyor_kit/GLB format/structure-doorway.glb" id="124_6pgw1"]
+[ext_resource type="PackedScene" uid="uid://bu5xpswh0sgwf" path="res://Models/conveyor_kit/GLB format/structure-high.glb" id="125_c2uyu"]
+[ext_resource type="PackedScene" uid="uid://deypd8ohvo0m2" path="res://Models/conveyor_kit/GLB format/structure-medium.glb" id="126_ghnvt"]
+[ext_resource type="PackedScene" uid="uid://cpeerkejxd46u" path="res://Models/conveyor_kit/GLB format/structure-short.glb" id="127_u6880"]
+[ext_resource type="PackedScene" uid="uid://clpfeengjmyom" path="res://Models/conveyor_kit/GLB format/structure-tall.glb" id="128_kru33"]
+[ext_resource type="PackedScene" uid="uid://bveiqk7mu5c8s" path="res://Models/conveyor_kit/GLB format/structure-wall.glb" id="129_3pksw"]
+[ext_resource type="PackedScene" uid="uid://dskqlarjflvg4" path="res://Models/conveyor_kit/GLB format/structure-window-wide.glb" id="130_bb3sk"]
+[ext_resource type="PackedScene" uid="uid://dt5hdekxagj1r" path="res://Models/conveyor_kit/GLB format/structure-window.glb" id="131_yb5dl"]
+[ext_resource type="PackedScene" uid="uid://bc37wcrt6s101" path="res://Models/conveyor_kit/GLB format/structure-yellow-high.glb" id="132_yq81l"]
+[ext_resource type="PackedScene" uid="uid://cmthn5uop3sc6" path="res://Models/conveyor_kit/GLB format/structure-yellow-medium.glb" id="133_iyf0m"]
+[ext_resource type="PackedScene" uid="uid://tjplx1e67pfw" path="res://Models/conveyor_kit/GLB format/structure-yellow-short.glb" id="134_eyteq"]
+[ext_resource type="PackedScene" uid="uid://cuajjfy7bvsvj" path="res://Models/conveyor_kit/GLB format/structure-yellow-tall.glb" id="135_84wnu"]
+[ext_resource type="PackedScene" uid="uid://das3urb4scc1e" path="res://Models/conveyor_kit/GLB format/top-large.glb" id="136_huumf"]
+[ext_resource type="PackedScene" uid="uid://dq6o04kfqw8a6" path="res://Models/conveyor_kit/GLB format/top.glb" id="137_u6g8m"]
 
 [node name="Node3D" type="Node3D"]
 
@@ -230,3 +291,125 @@
 [node name="wall-to-narrow2" parent="." instance=ExtResource("75_taaac")]
 
 [node name="wall2" parent="." instance=ExtResource("76_7ok71")]
+
+[node name="arrow-basic2" parent="." instance=ExtResource("77_2e7l6")]
+
+[node name="arrow2" parent="." instance=ExtResource("78_ibbu0")]
+
+[node name="box-large2" parent="." instance=ExtResource("79_f8d30")]
+
+[node name="box-long2" parent="." instance=ExtResource("80_ncxds")]
+
+[node name="box-small2" parent="." instance=ExtResource("81_at5if")]
+
+[node name="box-wide2" parent="." instance=ExtResource("82_4c52v")]
+
+[node name="conveyor-bars-fence" parent="." instance=ExtResource("83_42sre")]
+
+[node name="conveyor-bars-high" parent="." instance=ExtResource("84_4qf8c")]
+
+[node name="conveyor-bars-sides" parent="." instance=ExtResource("85_brv6q")]
+
+[node name="conveyor-bars-stripe-fence" parent="." instance=ExtResource("86_7qjh0")]
+
+[node name="conveyor-bars-stripe-high" parent="." instance=ExtResource("87_ip5wu")]
+
+[node name="conveyor-bars-stripe-side" parent="." instance=ExtResource("88_4nuc8")]
+
+[node name="conveyor-bars-stripe2" parent="." instance=ExtResource("89_h4xow")]
+
+[node name="conveyor-bars2" parent="." instance=ExtResource("90_17uqm")]
+
+[node name="conveyor-long-sides" parent="." instance=ExtResource("91_dcjwx")]
+
+[node name="conveyor-long-stripe-sides" parent="." instance=ExtResource("92_3tsss")]
+
+[node name="conveyor-long-stripe2" parent="." instance=ExtResource("93_mnerc")]
+
+[node name="conveyor-long2" parent="." instance=ExtResource("94_q5kr2")]
+
+[node name="conveyor-sides" parent="." instance=ExtResource("95_t4oiw")]
+
+[node name="conveyor-stripe-sides" parent="." instance=ExtResource("96_ifweo")]
+
+[node name="conveyor-stripe2" parent="." instance=ExtResource("97_ckmf0")]
+
+[node name="conveyor2" parent="." instance=ExtResource("98_y257c")]
+
+[node name="cover-bar2" parent="." instance=ExtResource("99_m0cbk")]
+
+[node name="cover-corner2" parent="." instance=ExtResource("100_v7mwb")]
+
+[node name="cover-hopper2" parent="." instance=ExtResource("101_bvhq5")]
+
+[node name="cover-stripe-bar2" parent="." instance=ExtResource("102_wo5y7")]
+
+[node name="cover-stripe-corner2" parent="." instance=ExtResource("103_t457y")]
+
+[node name="cover-stripe-hopper2" parent="." instance=ExtResource("104_67sas")]
+
+[node name="cover-stripe-top2" parent="." instance=ExtResource("105_732t8")]
+
+[node name="cover-stripe-window2" parent="." instance=ExtResource("106_l0ovo")]
+
+[node name="cover-stripe2" parent="." instance=ExtResource("107_x83i3")]
+
+[node name="cover-top2" parent="." instance=ExtResource("108_6bofr")]
+
+[node name="cover-window2" parent="." instance=ExtResource("109_33hne")]
+
+[node name="cover2" parent="." instance=ExtResource("110_8ypxw")]
+
+[node name="door-wide-closed2" parent="." instance=ExtResource("111_mflf2")]
+
+[node name="door-wide-half2" parent="." instance=ExtResource("112_nenii")]
+
+[node name="door-wide-open2" parent="." instance=ExtResource("113_u3x25")]
+
+[node name="door3" parent="." instance=ExtResource("114_gj3ny")]
+
+[node name="floor-large2" parent="." instance=ExtResource("115_5ievg")]
+
+[node name="floor2" parent="." instance=ExtResource("116_5sa4l")]
+
+[node name="robot-arm-a2" parent="." instance=ExtResource("117_hsmdh")]
+
+[node name="robot-arm-b2" parent="." instance=ExtResource("118_1qsq2")]
+
+[node name="scanner-high2" parent="." instance=ExtResource("119_0v7sw")]
+
+[node name="scanner-low2" parent="." instance=ExtResource("120_cai3i")]
+
+[node name="structure-corner-inner2" parent="." instance=ExtResource("121_oi5w8")]
+
+[node name="structure-corner-outer2" parent="." instance=ExtResource("122_60p6u")]
+
+[node name="structure-doorway-wide2" parent="." instance=ExtResource("123_c63ky")]
+
+[node name="structure-doorway2" parent="." instance=ExtResource("124_6pgw1")]
+
+[node name="structure-high2" parent="." instance=ExtResource("125_c2uyu")]
+
+[node name="structure-medium2" parent="." instance=ExtResource("126_ghnvt")]
+
+[node name="structure-short2" parent="." instance=ExtResource("127_u6880")]
+
+[node name="structure-tall2" parent="." instance=ExtResource("128_kru33")]
+
+[node name="structure-wall2" parent="." instance=ExtResource("129_3pksw")]
+
+[node name="structure-window-wide2" parent="." instance=ExtResource("130_bb3sk")]
+
+[node name="structure-window2" parent="." instance=ExtResource("131_yb5dl")]
+
+[node name="structure-yellow-high2" parent="." instance=ExtResource("132_yq81l")]
+
+[node name="structure-yellow-medium2" parent="." instance=ExtResource("133_iyf0m")]
+
+[node name="structure-yellow-short2" parent="." instance=ExtResource("134_eyteq")]
+
+[node name="structure-yellow-tall2" parent="." instance=ExtResource("135_84wnu")]
+
+[node name="top-large2" parent="." instance=ExtResource("136_huumf")]
+
+[node name="top2" parent="." instance=ExtResource("137_u6g8m")]
