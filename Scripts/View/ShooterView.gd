@@ -19,7 +19,6 @@ func _ready() -> void:
 	area.add_child(collision)
 	add_child(area)
 	area.input_event.connect(_on_area_clicked)
-	target_position = global_transform.origin
 
 func setup(shooter_data: Shooter):
 	shooter = shooter_data

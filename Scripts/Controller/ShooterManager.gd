@@ -46,11 +46,12 @@ func _on_conveyor_full():
 	print("Conveyor is full! Game might need to handle this")
 
 func _on_shooter_added_to_rack(shooter: Shooter, pos: Vector3):
+	print(pos)
 	var view: Node3D = _get_view_for_shooter(shooter)
 	if view == null:
 		return
 	
-	var world_pos = rackView.get_shooter_world_position(shooter)
+	var world_pos = rackView.get_shooter_world_position(shooter) + pos
 	view.set_position(world_pos)
 
 func _on_shooter_out_of_bullets(shooter: Shooter):
@@ -73,6 +74,10 @@ func create_shooter_view(shooter: Shooter):
 	var view = ShooterViewFactory.create_shooter_view(shooter, shooter_scene, grid_config, color_controller, Callable(self, "_on_shooter_clicked"))
 	add_child(view)
 	shooter_container_views[shooter] = view
+	
+	var start_pos = rackView.get_shooter_world_position(shooter)
+	view.global_transform.origin = start_pos
+	view.move_to(start_pos)
 	return view
 
 func get_current_step(shooter: Shooter) -> Step:
