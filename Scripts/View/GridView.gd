@@ -9,6 +9,7 @@ var gridNode : Node
 
 func set_grid(new_grid: Grid, color_controller: ColorController):
 	check_errors()
+	clear()
 	grid = new_grid
 	_generate_grid_view(color_controller)
 
@@ -41,3 +42,8 @@ func _generate_grid_view(color_controller: ColorController):
 			gridNode.add_child(cell_view)
 	
 	add_child(gridNode)
+
+func clear():
+	if gridNode != null and is_instance_valid(gridNode):
+		gridNode.queue_free()
+		gridNode = null

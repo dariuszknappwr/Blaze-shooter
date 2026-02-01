@@ -16,14 +16,15 @@ var rack: Rack
 var bench: Bench
 var current_level_index := 0
 var level_config: LevelConfig
+var grid: Grid
 
 func _ready():
 	if not GameControllerValidator.validate(self):
 		return
-	load_level(0)
 	initialize_game()
 
 func load_level(index: int) -> Grid:
+	destroy_data_models()
 	if index < 0 or index >= levels.size():
 		push_error("Invalid level index: %d" % index)
 		return null
@@ -36,17 +37,17 @@ func load_level(index: int) -> Grid:
 	color_controller.legend = level_config.grid_legend
 	
 	var loader = GridLoader.new()
-	var grid = loader.load_from_file(level_config.map_path)
-	if grid == null:
-		push_error("GameController: failed to load grid from file")
+	var grid_data = loader.load_from_file(level_config.map_path)
+	if grid_data == null:
+		print("No more levels! Game completed.")
 		return null
 	
-	grid.level_completed.connect(load_next_level)
-	
-	return grid
+	grid_data.level_completed.connect(load_next_level)
+		
+	return grid_data
 
 func initialize_game() -> void:
-	var grid = load_level(current_level_index)
+	grid = load_level(current_level_index)
 	if grid == null:
 		return
 	grid_view.set_grid(grid, color_controller)
@@ -65,16 +66,20 @@ func initialize_game() -> void:
 	
 	var grid_size = grid.get_grid_size().y
 	var conveyor_size = 1
-	rackView.setup(rack, Vector3.BACK * (grid_size + conveyor_size) * grid_config.cell_size)
+	var rack_starting_position = Vector3.BACK * (grid_size + conveyor_size) * grid_config.cell_size
+	rackView.setup(rack, rack_starting_position)
 	shooter_manager.spawn_shooters(level_config.shooter_configs, rack, conveyor)
 
 
 func load_next_level():
 	var next_index = current_level_index + 1
-	var grid = load_level(next_index)
-	if grid == null:
-		print("No more levels! Game completed.")
-		scene_controller.show_game_over()
-		return
+	grid = load_level(next_index)
+	
 	
 	initialize_game()
+
+func destroy_data_models():
+	grid = null
+	rack = null
+	bench = null
+	grid_view.clear()

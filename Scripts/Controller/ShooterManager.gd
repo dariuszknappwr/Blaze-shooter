@@ -23,6 +23,7 @@ func _process(delta: float):
 		view.move_to(target_pos)
 
 func spawn_shooters(shooter_configs: Array, shooter_rack: Rack, conveyorPath_: ConveyorPath):
+	clear()
 	rack = shooter_rack
 	conveyor = conveyorPath_
 	
@@ -31,8 +32,6 @@ func spawn_shooters(shooter_configs: Array, shooter_rack: Rack, conveyorPath_: C
 		var symbol = cfg.color_symbol
 		var shooter = create_shooter(symbol, cfg.bullets, i)
 		var view = create_shooter_view(shooter)
-		print("Color_symbol:")
-		print(cfg.color_symbol)
 	
 	_update_shooter_view()
 
@@ -51,7 +50,7 @@ func _on_shooter_added_to_rack(shooter: Shooter, pos: Vector3):
 	if view == null:
 		return
 	
-	var world_pos = rackView.get_shooter_world_position(shooter, rack)
+	var world_pos = rackView.get_shooter_world_position(shooter)
 	view.set_position(world_pos)
 
 func _on_shooter_out_of_bullets(shooter: Shooter):
@@ -62,7 +61,7 @@ func _on_shooter_out_of_bullets(shooter: Shooter):
 func _update_shooter_view():
 	for shooter in shooter_container_views.keys():
 		var view = _get_view_for_shooter(shooter)
-		var world_pos = rackView.get_shooter_world_position(shooter, rack)
+		var world_pos = rackView.get_shooter_world_position(shooter)
 		view.set_position(world_pos)
 
 func create_shooter(symbol: String, bullets: int, column: int):
@@ -136,3 +135,9 @@ func _move_shooter_from_rack_to_conveyor(shooter: Shooter) -> bool:
 	rack.remove_shooter_from_top(shooter)
 	conveyor.put_shooter_on_conveyor(shooter)
 	return true
+
+func clear():
+	for shooterView in shooter_container_views.values():
+		shooterView.queue_free()
+	shooter_container_views.clear()
+		
