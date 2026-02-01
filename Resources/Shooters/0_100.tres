@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="ShooterConfig" load_steps=2 format=3 uid="uid://3pic7le4l0ss"]
+
+[ext_resource type="Script" uid="uid://4nxrp57h5wbe" path="res://Scripts/Data/ShooterConfig.gd" id="1_ob8eg"]
+
+[resource]
+script = ExtResource("1_ob8eg")
+bullets = 100
+metadata/_custom_type_script = "uid://4nxrp57h5wbe"
