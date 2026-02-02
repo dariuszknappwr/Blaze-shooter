@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=3 uid="uid://w47h8kxhiq20"]
+[gd_scene load_steps=22 format=3 uid="uid://w47h8kxhiq20"]
 
 [ext_resource type="PackedScene" uid="uid://exxg2xsnft62" path="res://Models/mesh_instance_3d.tscn" id="2_bo1nx"]
 [ext_resource type="Resource" uid="uid://bcinqq7jmbp36" path="res://Resources/grid_padding.tres" id="3_hibaj"]
@@ -9,7 +9,6 @@
 [ext_resource type="Script" uid="uid://g6yqee1hse0m" path="res://Scripts/Controller/ShooterManager.gd" id="6_344ge"]
 [ext_resource type="Resource" uid="uid://c4vunvhlggmsa" path="res://Resources/Levels/Level01.tres" id="6_b3802"]
 [ext_resource type="Resource" uid="uid://co7r1qqbioqgt" path="res://Resources/Levels/Level03.tres" id="6_pdsj5"]
-[ext_resource type="Resource" uid="uid://cm1g36qpfu4jx" path="res://Resources/Levels/Level02.tres" id="7_b3802"]
 [ext_resource type="PackedScene" uid="uid://oxw5asvujpy" path="res://Models/shooter.tscn" id="7_ynf5e"]
 [ext_resource type="Resource" uid="uid://bwubhfgt2p8tq" path="res://Resources/GridConfig.tres" id="8_fevyy"]
 [ext_resource type="Script" uid="uid://ov4rieg0a4il" path="res://Scripts/Controller/ColorController.gd" id="8_ynf5e"]
@@ -46,7 +45,7 @@ grid_config = ExtResource("3_hibaj")
 
 [node name="GameController" type="Node" parent="." node_paths=PackedStringArray("grid_view", "shooter_manager", "color_controller", "conveyorView", "conveyorController", "benchController", "rackView", "scene_controller", "benchView", "camera")]
 script = ExtResource("3_jjvhh")
-levels = Array[ExtResource("5_h1bgf")]([ExtResource("6_pdsj5"), ExtResource("6_b3802"), ExtResource("7_b3802")])
+levels = Array[ExtResource("5_h1bgf")]([ExtResource("6_b3802"), ExtResource("6_pdsj5")])
 grid_view = NodePath("../GridView")
 grid_config = ExtResource("8_fevyy")
 shooter_manager = NodePath("../ShooterManager")

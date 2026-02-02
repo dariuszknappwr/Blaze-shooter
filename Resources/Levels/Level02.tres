@@ -12,5 +12,6 @@ map_path = "Levels/2.txt"
 shooter_configs = Array[ExtResource("2_d6lsa")]([ExtResource("4_2tl71"), ExtResource("4_2tl71")])
 grid_legend = ExtResource("1_3spn5")
 level_scene = ExtResource("2_2tl71")
-camera_size = 36.5
+camera_position = Vector3(10, 20, 10)
+camera_size = 35.0
 metadata/_custom_type_script = "uid://d0ftwgi4lfyy6"
