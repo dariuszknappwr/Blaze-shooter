@@ -39,6 +39,7 @@ func load_level(index: int) -> Grid:
 	color_controller.legend = level_config.grid_legend
 	
 	var loader = GridLoader.new()
+	var file 
 	var grid_data = loader.load_from_file(level_config.map_path)
 	if grid_data == null:
 		print("No more levels! Game completed.")

@@ -1,14 +1,8 @@
 extends RefCounted
 class_name GridLoader
 
-func load_from_file(path: String) -> Grid:
-	var file = FileAccess.open(path, FileAccess.READ)
-	if file == null:
-		push_error("Cannot open file: " + path + ". Check if file exists and is correct")
-		return null
-	
-	var text  = file.get_as_text()
-	file.close()
+func load_from_file(text: String) -> Grid:
+
 	
 	var raw_lines = text.split("\n", true)
 	var lines = _trim_empty_lines(raw_lines)

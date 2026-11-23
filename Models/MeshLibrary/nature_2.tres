@@ -1,7 +1,7 @@
-[gd_resource type="MeshLibrary" load_steps=652 format=4 uid="uid://tsexe3keddnw"]
+[gd_resource type="MeshLibrary" format=4 uid="uid://tsexe3keddnw"]
 
-[ext_resource type="Texture2D" uid="uid://b6ypu1ytr7fbl" path="res://Models/GLB format/Textures/colormap.png" id="1_ahsdy"]
-[ext_resource type="Texture2D" uid="uid://b8g5aj8qly8yr" path="res://Models/conveyor_kit/GLB format/Textures/colormap.png" id="2_1xkkm"]
+[ext_resource type="Texture2D" uid="uid://2xpctibjnny2" path="res://Models/GLB format/Textures/colormap.png" id="1_ahsdy"]
+[ext_resource type="Texture2D" uid="uid://cpopjgsnfjel1" path="res://Models/conveyor_kit/GLB format/Textures/colormap.png" id="2_1xkkm"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_is72p"]
 resource_name = "colormap"
