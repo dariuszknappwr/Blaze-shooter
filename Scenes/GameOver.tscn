@@ -1,11 +1,11 @@
-[gd_scene load_steps=2 format=3 uid="uid://dlsgm4aaaqoqg"]
+[gd_scene format=3 uid="uid://dlsgm4aaaqoqg"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_qg30o"]
 font_size = 60
 
-[node name="GameOver" type="Node3D"]
+[node name="GameOver" type="Node3D" unique_id=789634637]
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1225006087]
 offset_right = 811.0
 offset_bottom = 907.0
 text = "Game Over"

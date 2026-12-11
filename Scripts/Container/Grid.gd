@@ -8,18 +8,24 @@ var _values := []
 signal level_completed
 
 func _init(w: int, l: int):
+	#assert(are_dimensions_valid(w, l), "Width and length must be greater than 0!")
+	if(not are_dimensions_valid(w, l)):
+		push_error("Width and length must be greater than 0!")
+		return 
 	_width = w
 	_length = l
 	_generate_empty_grid()
 
+func get_width():
+	return _width
 
-func _generate_empty_grid():
-	_values.clear()
-	for y in range(_length):
-		var row := []
-		for x in range(_width):
-			row.append(Cell.new())
-		_values.append(row)
+func get_length():
+	return _length
+
+func are_dimensions_valid(w: int, l: int) -> bool:
+	return w > 0 and l > 0 
+
+
 
 func set_cell(x: int, y: int, cell: Cell) -> void:
 	if not in_bounds(Vector2i(x, y)):
@@ -33,9 +39,11 @@ func get_cell(x: int, y:int) -> Cell:
 		return
 	return _values[y][x]
 
+#TODO there is in_bound and are_dimensions_valid functions. Maybe seperate grid creation from checking cells on grid.
 func in_bounds(pos: Vector2i) -> bool:
 	return pos.x >= 0 and pos.x < _width and pos.y >= 0 and pos.y < _length
 
+#TODO what is safe, why is there an "unsafe" option?
 func get_cell_safe(x: int, y: int) -> Cell:
 	if not in_bounds(Vector2i(x,y)):
 		return null
@@ -70,7 +78,17 @@ func get_number_of_non_empty_cells():
 				non_empty_cells += 1
 	return non_empty_cells
 
+#TODO seperate level clear condition logic from grid logic
 func check_if_level_cleared():
 	if get_number_of_non_empty_cells() == 0:
 		level_completed.emit()
 		print("Level Cleared")
+
+#TODO I don't like the name and the logic behind it. It should be an integral part of creating a grid containing level data.
+func _generate_empty_grid():
+	_values.clear()
+	for y in range(_length):
+		var row := []
+		for x in range(_width):
+			row.append(Cell.new())
+		_values.append(row)

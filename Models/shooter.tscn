@@ -1,22 +1,22 @@
-[gd_scene load_steps=5 format=3 uid="uid://oxw5asvujpy"]
+[gd_scene format=3 uid="uid://oxw5asvujpy"]
 
-[ext_resource type="Script" uid="uid://fd5ysuvvhs2u" path="res://Scripts/View/ShooterView.gd" id="1_g72d6"]
+[ext_resource type="Script" uid="uid://bo2ma8racyn54" path="res://Scripts/View/ShooterView.gd" id="1_g72d6"]
 [ext_resource type="Script" uid="uid://bu5wlhnmtwknd" path="res://Scripts/Data/GridConfig.gd" id="2_qt8dg"]
-[ext_resource type="ArrayMesh" uid="uid://cffve2401iphp" path="res://Models/tower_defense/weapon-cannon.obj" id="3_qdjya"]
+[ext_resource type="ArrayMesh" uid="uid://batt0mr3p0x3d" path="res://Models/tower_defense/weapon-cannon.obj" id="3_qdjya"]
 
 [sub_resource type="Resource" id="Resource_6bp64"]
 script = ExtResource("2_qt8dg")
 metadata/_custom_type_script = "uid://bu5wlhnmtwknd"
 
-[node name="Shooter" type="Node3D"]
+[node name="Shooter" type="Node3D" unique_id=1510180732]
 script = ExtResource("1_g72d6")
 grid_config = SubResource("Resource_6bp64")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1887669854]
 transform = Transform3D(-2, 0, -1.7484555e-07, 0, 2, 0, 1.7484555e-07, 0, -2, 0, 0, 0)
 mesh = ExtResource("3_qdjya")
 
-[node name="Label3D" type="Label3D" parent="."]
+[node name="Label3D" type="Label3D" parent="." unique_id=1410599653]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0634689, 0)
 text = "10"
 font_size = 160

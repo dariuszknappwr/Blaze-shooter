@@ -1,8 +1,8 @@
-[gd_resource type="Resource" script_class="LevelConfig" load_steps=13 format=3 uid="uid://co7r1qqbioqgt"]
+[gd_resource type="Resource" script_class="LevelConfig" format=3 uid="uid://co7r1qqbioqgt"]
 
 [ext_resource type="Resource" uid="uid://bhc1cff4h6pop" path="res://Resources/Legends/Pikachu_legend.tres" id="1_mw7aj"]
-[ext_resource type="Script" uid="uid://d0ftwgi4lfyy6" path="res://Scripts/Data/LevelConfig.gd" id="1_y61wd"]
-[ext_resource type="Script" uid="uid://4nxrp57h5wbe" path="res://Scripts/Data/ShooterConfig.gd" id="2_fv0dg"]
+[ext_resource type="Script" uid="uid://c7f7wfl6nm3re" path="res://Scripts/Data/LevelConfig.gd" id="1_y61wd"]
+[ext_resource type="Script" uid="uid://blemol2jwam7t" path="res://Scripts/Data/ShooterConfig.gd" id="2_fv0dg"]
 [ext_resource type="PackedScene" uid="uid://dqj8twym68243" path="res://Scenes/Level03.tscn" id="2_y6tmg"]
 [ext_resource type="Resource" uid="uid://3pic7le4l0ss" path="res://Resources/Shooters/0_100.tres" id="5_mw7aj"]
 [ext_resource type="Resource" uid="uid://b4ujlak0ueemo" path="res://Resources/Shooters/0_76.tres" id="6_8kmqs"]
@@ -15,7 +15,6 @@
 
 [resource]
 script = ExtResource("1_y61wd")
-map_path = "Levels/3.txt"
 shooter_configs = Array[ExtResource("2_fv0dg")]([ExtResource("11_jb7n4"), ExtResource("5_mw7aj"), ExtResource("8_d71w8"), ExtResource("11_jb7n4"), ExtResource("5_mw7aj"), ExtResource("8_d71w8"), ExtResource("5_mw7aj"), ExtResource("6_8kmqs"), ExtResource("7_n74nc"), ExtResource("9_hf1us"), ExtResource("7_n74nc"), ExtResource("10_xpoq8"), ExtResource("8_d71w8"), ExtResource("8_d71w8"), ExtResource("8_d71w8"), ExtResource("7_n74nc"), ExtResource("7_n74nc"), ExtResource("12_wodme"), ExtResource("8_d71w8"), ExtResource("5_mw7aj"), ExtResource("8_d71w8"), ExtResource("5_mw7aj"), ExtResource("11_jb7n4"), ExtResource("5_mw7aj"), ExtResource("5_mw7aj")])
 grid_legend = ExtResource("1_mw7aj")
 level_scene = ExtResource("2_y6tmg")

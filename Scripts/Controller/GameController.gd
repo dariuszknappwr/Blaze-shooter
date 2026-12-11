@@ -28,7 +28,7 @@ func _ready():
 func load_level(index: int) -> Grid:
 	destroy_data_models()
 	if index < 0 or index >= levels.size():
-		push_error("Invalid level index: %d" % index)
+		push_error("Invalid level index: %d. Out of bounds[0,%d]" % index % levels.size())
 		return null
 	
 	current_level_index = index
@@ -38,9 +38,10 @@ func load_level(index: int) -> Grid:
 	
 	color_controller.legend = level_config.grid_legend
 	
-	var loader = GridLoader.new()
-	var file 
-	var grid_data = loader.load_from_file(level_config.map_path)
+	#var fileLoader = FileLoader.new()
+	var gridLoader = GridLoader.new()
+	
+	var grid_data = gridLoader.load_from_file(level_config.file_path)
 	if grid_data == null:
 		print("No more levels! Game completed.")
 		return null
@@ -79,6 +80,10 @@ func initialize_game() -> void:
 	
 	camera.global_transform.origin = level_config.camera_position
 	camera.size = level_config.camera_size
+
+#func get_next_level_grid():
+#	var next_level_index = current_level_index +1
+#	return load_level(next_level_index)
 
 func load_next_level():
 	var next_index = current_level_index + 1

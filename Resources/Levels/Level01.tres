@@ -1,8 +1,8 @@
-[gd_resource type="Resource" script_class="LevelConfig" load_steps=15 format=3 uid="uid://c4vunvhlggmsa"]
+[gd_resource type="Resource" script_class="LevelConfig" format=3 uid="uid://c4vunvhlggmsa"]
 
 [ext_resource type="Resource" uid="uid://4kexjnb7kxsr" path="res://Resources/Legends/dog_legend.tres" id="1_6eu0t"]
-[ext_resource type="Script" uid="uid://d0ftwgi4lfyy6" path="res://Scripts/Data/LevelConfig.gd" id="1_6u03i"]
-[ext_resource type="Script" uid="uid://4nxrp57h5wbe" path="res://Scripts/Data/ShooterConfig.gd" id="2_p7u10"]
+[ext_resource type="Script" uid="uid://c7f7wfl6nm3re" path="res://Scripts/Data/LevelConfig.gd" id="1_6u03i"]
+[ext_resource type="Script" uid="uid://blemol2jwam7t" path="res://Scripts/Data/ShooterConfig.gd" id="2_p7u10"]
 [ext_resource type="PackedScene" uid="uid://ctkcy0jl3qclq" path="res://Scenes/Level01.tscn" id="2_xo5il"]
 [ext_resource type="Resource" uid="uid://cv6t1ql5p3pvn" path="res://Resources/Shooters/5_2.tres" id="5_ayikc"]
 [ext_resource type="Resource" uid="uid://ctp5fbvyv48ly" path="res://Resources/Shooters/0_40.tres" id="5_xo5il"]
@@ -17,10 +17,9 @@
 
 [resource]
 script = ExtResource("1_6u03i")
-map_path = "Levels/1.txt"
+file_path = "res://Levels/1.txt"
 shooter_configs = Array[ExtResource("2_p7u10")]([ExtResource("5_ayikc"), ExtResource("6_0n5i6"), ExtResource("8_w6ha8"), ExtResource("8_0pc23"), ExtResource("5_xo5il"), ExtResource("5_xo5il"), ExtResource("10_kaqe8"), ExtResource("7_1tf16"), ExtResource("6_0n5i6"), ExtResource("12_e5a3j"), ExtResource("7_twpw3"), ExtResource("7_1tf16"), ExtResource("14_g1031"), ExtResource("6_0n5i6"), ExtResource("7_twpw3"), ExtResource("5_xo5il")])
 grid_legend = ExtResource("1_6eu0t")
 level_scene = ExtResource("2_xo5il")
 camera_position = Vector3(10, 20, 20)
 camera_size = 36.5
-metadata/_custom_type_script = "uid://d0ftwgi4lfyy6"

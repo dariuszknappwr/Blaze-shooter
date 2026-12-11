@@ -1,26 +1,26 @@
-[gd_scene load_steps=18 format=3 uid="uid://dqj8twym68243"]
+[gd_scene format=3 uid="uid://dqj8twym68243"]
 
 [ext_resource type="MeshLibrary" uid="uid://bi8iob00o64xg" path="res://Models/MeshLibrary/nature_1.tres" id="2_8go4o"]
 [ext_resource type="MeshLibrary" uid="uid://tsexe3keddnw" path="res://Models/MeshLibrary/nature_2.tres" id="2_ro47t"]
-[ext_resource type="PackedScene" uid="uid://b1okn4xxlvun5" path="res://Models/conveyor_kit/GLB format/box-large.glb" id="3_8go4o"]
-[ext_resource type="PackedScene" uid="uid://c74hmximhk0nm" path="res://Models/conveyor_kit/GLB format/arrow.glb" id="4_tcxtl"]
-[ext_resource type="PackedScene" uid="uid://vho7fk7llfr3" path="res://Models/conveyor_kit/GLB format/box-long.glb" id="5_44tgu"]
-[ext_resource type="PackedScene" uid="uid://ctp3e30vlb4tn" path="res://Models/conveyor_kit/GLB format/box-small.glb" id="6_s7ntv"]
-[ext_resource type="PackedScene" uid="uid://5pttouhwupg1" path="res://Models/conveyor_kit/GLB format/conveyor-bars-fence.glb" id="7_1374i"]
-[ext_resource type="PackedScene" uid="uid://chyextchc36om" path="res://Models/conveyor_kit/GLB format/conveyor-bars-sides.glb" id="8_1lwqk"]
-[ext_resource type="PackedScene" uid="uid://ilv0f3o8lnra" path="res://Models/conveyor_kit/GLB format/conveyor-bars-stripe-side.glb" id="9_f6bnc"]
-[ext_resource type="ArrayMesh" uid="uid://b2b5b5lbrh8ra" path="res://Models/tower_defense/detail-tree-large.obj" id="10_clkfy"]
-[ext_resource type="PackedScene" uid="uid://csyaikgx222um" path="res://Models/conveyor_kit/GLB format/cover-corner.glb" id="10_qaus4"]
-[ext_resource type="PackedScene" uid="uid://b58shlgaqjy14" path="res://Models/conveyor_kit/GLB format/conveyor-long.glb" id="11_1lwqk"]
-[ext_resource type="ArrayMesh" uid="uid://c5xwx8beksdu1" path="res://Models/tower_defense/enemy-ufo-a.obj" id="11_6lylw"]
-[ext_resource type="ArrayMesh" uid="uid://bj21v7fqok3dm" path="res://Models/tower_defense/detail-dirt.obj" id="14_qhnwx"]
-[ext_resource type="ArrayMesh" uid="uid://mmg3j8cqt8mg" path="res://Models/tower_defense/snow-detail-crystal-large.obj" id="15_u413x"]
-[ext_resource type="ArrayMesh" uid="uid://ca3fvwvvarvql" path="res://Models/tower_defense/snow-wood-structure-high.obj" id="16_qhnwx"]
-[ext_resource type="ArrayMesh" uid="uid://bfa5uufrptrxi" path="res://Models/tower_defense/spawn-round.obj" id="17_u413x"]
+[ext_resource type="PackedScene" uid="uid://b3tp5kob0vfey" path="res://Models/conveyor_kit/GLB format/box-large.glb" id="3_8go4o"]
+[ext_resource type="PackedScene" uid="uid://coqp8ji16of4l" path="res://Models/conveyor_kit/GLB format/arrow.glb" id="4_tcxtl"]
+[ext_resource type="PackedScene" uid="uid://ddwj1miub0qo7" path="res://Models/conveyor_kit/GLB format/box-long.glb" id="5_44tgu"]
+[ext_resource type="PackedScene" uid="uid://cd7yxbjaot4o8" path="res://Models/conveyor_kit/GLB format/box-small.glb" id="6_s7ntv"]
+[ext_resource type="PackedScene" uid="uid://cbvai5tmbny6s" path="res://Models/conveyor_kit/GLB format/conveyor-bars-fence.glb" id="7_1374i"]
+[ext_resource type="PackedScene" uid="uid://b6t338x3bm1s5" path="res://Models/conveyor_kit/GLB format/conveyor-bars-sides.glb" id="8_1lwqk"]
+[ext_resource type="PackedScene" uid="uid://baa8ubj67eb0j" path="res://Models/conveyor_kit/GLB format/conveyor-bars-stripe-side.glb" id="9_f6bnc"]
+[ext_resource type="ArrayMesh" uid="uid://bwyknf5jl50s5" path="res://Models/tower_defense/detail-tree-large.obj" id="10_clkfy"]
+[ext_resource type="PackedScene" uid="uid://dib7lsjk7xcij" path="res://Models/conveyor_kit/GLB format/cover-corner.glb" id="10_qaus4"]
+[ext_resource type="PackedScene" uid="uid://cawpy4xncd34i" path="res://Models/conveyor_kit/GLB format/conveyor-long.glb" id="11_1lwqk"]
+[ext_resource type="ArrayMesh" uid="uid://bejuhangnv4wb" path="res://Models/tower_defense/enemy-ufo-a.obj" id="11_6lylw"]
+[ext_resource type="ArrayMesh" uid="uid://3dglc802d3nh" path="res://Models/tower_defense/detail-dirt.obj" id="14_qhnwx"]
+[ext_resource type="ArrayMesh" uid="uid://c66t22sajndww" path="res://Models/tower_defense/snow-detail-crystal-large.obj" id="15_u413x"]
+[ext_resource type="ArrayMesh" uid="uid://6ilm0vw0wdy6" path="res://Models/tower_defense/snow-wood-structure-high.obj" id="16_qhnwx"]
+[ext_resource type="ArrayMesh" uid="uid://cyeqt0fil5i7j" path="res://Models/tower_defense/spawn-round.obj" id="17_u413x"]
 
-[node name="Level03" type="Node3D"]
+[node name="Level03" type="Node3D" unique_id=285664385]
 
-[node name="Ground" type="GridMap" parent="."]
+[node name="Ground" type="GridMap" parent="." unique_id=1291732085]
 mesh_library = ExtResource("2_8go4o")
 cell_size = Vector3(10, 2, 10)
 cell_scale = 10.0
@@ -29,10 +29,10 @@ data = {
 }
 metadata/_editor_floor_ = Vector3(0, -1, 0)
 
-[node name="UnderMap" type="GridMap" parent="."]
+[node name="UnderMap" type="GridMap" parent="." unique_id=1112241631]
 mesh_library = ExtResource("2_8go4o")
 
-[node name="Conveyor" type="GridMap" parent="."]
+[node name="Conveyor" type="GridMap" parent="." unique_id=71521459]
 mesh_library = ExtResource("2_ro47t")
 cell_scale = 2.0
 data = {
@@ -40,7 +40,7 @@ data = {
 }
 metadata/_editor_floor_ = Vector3(0, -1, 0)
 
-[node name="Above Conveyor" type="GridMap" parent="."]
+[node name="Above Conveyor" type="GridMap" parent="." unique_id=1943354838]
 mesh_library = ExtResource("2_ro47t")
 cell_scale = 2.0
 data = {
@@ -48,57 +48,57 @@ data = {
 }
 metadata/_editor_floor_ = Vector3(0, -1, 0)
 
-[node name="around Conveyor" type="Node3D" parent="."]
+[node name="around Conveyor" type="Node3D" parent="." unique_id=982169056]
 
-[node name="box-large2" parent="around Conveyor" instance=ExtResource("3_8go4o")]
+[node name="box-large2" parent="around Conveyor" unique_id=801860795 instance=ExtResource("3_8go4o")]
 transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 23.245785, -1.0452995, 61.04778)
 
-[node name="arrow2" parent="around Conveyor/box-large2" instance=ExtResource("4_tcxtl")]
+[node name="arrow2" parent="around Conveyor/box-large2" unique_id=12903014 instance=ExtResource("4_tcxtl")]
 transform = Transform3D(-0.9635698, 0, -0.26745692, 0, 1, 0, 0.26745692, 0, -0.9635698, 0, 0.31014192, 0)
 
-[node name="box-long2" parent="around Conveyor" instance=ExtResource("5_44tgu")]
+[node name="box-long2" parent="around Conveyor" unique_id=463698664 instance=ExtResource("5_44tgu")]
 transform = Transform3D(3.783572, 0, 1.2979151, 0, 4, 0, -1.2979151, 0, 3.783572, 11.088991, -1.0452976, 60.23436)
 
-[node name="box-small2" parent="around Conveyor" instance=ExtResource("6_s7ntv")]
+[node name="box-small2" parent="around Conveyor" unique_id=984996071 instance=ExtResource("6_s7ntv")]
 transform = Transform3D(2.6370413, -1.9293158, 2.3073263, 2.3618593, 3.2282536, 0, -1.8621587, 1.362395, 3.2674525, 20.34059, -1.0452995, 62.82489)
 
-[node name="conveyor-bars-fence" parent="around Conveyor" instance=ExtResource("7_1374i")]
+[node name="conveyor-bars-fence" parent="around Conveyor" unique_id=1007433750 instance=ExtResource("7_1374i")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.347809, 0, 56.639168)
 
-[node name="conveyor-bars-sides" parent="around Conveyor" instance=ExtResource("8_1lwqk")]
+[node name="conveyor-bars-sides" parent="around Conveyor" unique_id=963894459 instance=ExtResource("8_1lwqk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.771576, 0, 56.501465)
 
-[node name="conveyor-bars-stripe-side" parent="around Conveyor" instance=ExtResource("9_f6bnc")]
+[node name="conveyor-bars-stripe-side" parent="around Conveyor" unique_id=1201891214 instance=ExtResource("9_f6bnc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.697723, 0, 56.91434)
 
-[node name="DetailTreeLarge" type="MeshInstance3D" parent="around Conveyor"]
+[node name="DetailTreeLarge" type="MeshInstance3D" parent="around Conveyor" unique_id=1515527812]
 transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 53.591396, -0.8817053, 33.272133)
 mesh = ExtResource("10_clkfy")
 
-[node name="EnemyUfoA" type="MeshInstance3D" parent="around Conveyor"]
+[node name="EnemyUfoA" type="MeshInstance3D" parent="around Conveyor" unique_id=1332518953]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.727444, -219.99463, 51.006783)
 mesh = ExtResource("11_6lylw")
 
-[node name="Bench" type="Node3D" parent="."]
+[node name="Bench" type="Node3D" parent="." unique_id=849489306]
 
-[node name="cover-corner6" parent="Bench" instance=ExtResource("10_qaus4")]
+[node name="cover-corner6" parent="Bench" unique_id=315081019 instance=ExtResource("10_qaus4")]
 transform = Transform3D(4, 0, 0, 0, 1, 0, 0, 0, 1, 50, -1.201, 0)
 
-[node name="conveyor-long2" parent="." instance=ExtResource("11_1lwqk")]
+[node name="conveyor-long2" parent="." unique_id=1843952342 instance=ExtResource("11_1lwqk")]
 transform = Transform3D(2.021399, 0, -1.4778285, 0, 2, 0, 2.2167425, 0, 1.3475991, 45.677513, -1.3069072, 0.92237926)
 
-[node name="DetailDirt" type="MeshInstance3D" parent="."]
+[node name="DetailDirt" type="MeshInstance3D" parent="." unique_id=667906501]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 40.702477, -0.6605816, 59.971405)
 mesh = ExtResource("14_qhnwx")
 
-[node name="SnowDetailCrystalLarge" type="MeshInstance3D" parent="."]
+[node name="SnowDetailCrystalLarge" type="MeshInstance3D" parent="." unique_id=196294531]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 51.85332, -1.6781867, 44.88113)
 mesh = ExtResource("15_u413x")
 
-[node name="SnowWoodStructureHigh" type="MeshInstance3D" parent="."]
+[node name="SnowWoodStructureHigh" type="MeshInstance3D" parent="." unique_id=1193198944]
 transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 50.95115, -3.8459854, 15.279434)
 mesh = ExtResource("16_qhnwx")
 
-[node name="SpawnRound" type="MeshInstance3D" parent="."]
+[node name="SpawnRound" type="MeshInstance3D" parent="." unique_id=328702843]
 transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 50.756676, 0, 15.259155)
 mesh = ExtResource("17_u413x")

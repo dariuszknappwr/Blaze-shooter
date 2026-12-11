@@ -1,9 +1,7 @@
-[gd_scene load_steps=3 format=3 uid="uid://dnwyiqs0cq07t"]
+[gd_scene format=3 uid="uid://dnwyiqs0cq07t"]
 
 [ext_resource type="PackedScene" uid="uid://g2w2608bc2dy" path="res://Models/cloud.glb" id="1_i8r6c"]
-[ext_resource type="Script" uid="uid://bqmahs16hwies" path="res://Scripts/cloud-color-changer.gd" id="2_smi8r"]
 
-[node name="Models" type="Node3D"]
+[node name="Models" type="Node3D" unique_id=1300146880]
 
-[node name="cube2" parent="." instance=ExtResource("1_i8r6c")]
-script = ExtResource("2_smi8r")
+[node name="cube2" parent="." unique_id=1292873023 instance=ExtResource("1_i8r6c")]

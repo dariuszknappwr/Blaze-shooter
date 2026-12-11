@@ -1,6 +1,6 @@
-[gd_resource type="Resource" script_class="ShooterConfig" load_steps=2 format=3 uid="uid://cft8ie8wbrvng"]
+[gd_resource type="Resource" script_class="ShooterConfig" format=3 uid="uid://cft8ie8wbrvng"]
 
-[ext_resource type="Script" uid="uid://4nxrp57h5wbe" path="res://Scripts/Data/ShooterConfig.gd" id="1_218f2"]
+[ext_resource type="Script" uid="uid://blemol2jwam7t" path="res://Scripts/Data/ShooterConfig.gd" id="1_218f2"]
 
 [resource]
 script = ExtResource("1_218f2")

@@ -9,7 +9,6 @@ func _on_game_over():
 
 func show_game_over():
 	get_tree().change_scene_to_packed(game_over_scene)
-	
 
 func load_level_scene(scene: PackedScene):
 	if scene == null:
